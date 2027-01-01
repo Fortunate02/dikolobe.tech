@@ -1,3 +1,5 @@
+    src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+    
     emailjs.init({
         publicKey: "2YieFy6NeArO2GsoD"
     });
